@@ -10,7 +10,7 @@ Uma Point Light foi colocada em cima do Andarilho, com intensidade 10 e cor amar
 
 # Configuração 2
 <img width="1101" height="612" alt="PADRÃO LUZ 2 PRINT 1" src="https://github.com/user-attachments/assets/13c1e415-a94d-41ae-b4de-3c96abf699ce" />
-A configuração 2 usa uma Directional Light na cor laranja, dando uma impressão de pôr do Sol com uma intensidade 275, trazendo um ar de aconchego e nostalgia ao observador, em um ângulo de X em 100, Y em -75, simulando um pôr do Sol e Z em 0.
+A configuração 2 usa uma Directional Light na cor laranja, dando uma impressão de pôr do Sol com uma intensidade 275, trazendo um ar de aconchego e nostalgia ao observador ao mesmo tempo que causa estranhamento, pelos pilares presentes na sala da cena, em um ângulo de X em 100, Y em -75, simulando um pôr do Sol e Z em 0.
 <img width="1100" height="613" alt="PADRÃO LUZ 2 PRINT 2" src="https://github.com/user-attachments/assets/94472e5f-13ed-4e9d-a9ae-6796d6292b24" />
 Uma Spot Light foi colocada sob uma bola flutuante, trazendo um efeito legal, com uma intensidade 200 num ângulo de rotação X em -184, Y em 0 e Z em 30,
 e Directional Light na cor laranja, dando uma impressão de pôr do Sol, X em 50, Y em -30, simulando um pôr do Sol e Z em 0.
